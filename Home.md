@@ -1,1 +1,1 @@
-Welcome to the Halal_Guerrilla wiki!
+### Halal Games project 1: Guerrilla War
