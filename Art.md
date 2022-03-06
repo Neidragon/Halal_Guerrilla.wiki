@@ -15,7 +15,8 @@ There are many similarities between the game and the historical events that can 
 The map that appears in the game, which shows the players how far are they ”from liberation”, or how far the players are from the final boss, resembles Cuba and what the island looks like.
 
 ![image](https://user-images.githubusercontent.com/99959289/156934831-c549dd40-f485-4e69-8444-ca5bc146051e.jpg)
-![image (1)](https://user-images.githubusercontent.com/99959289/156935032-bb870173-f835-40a1-9c70-59b31758b72d.jpg)
+![image (2)](https://user-images.githubusercontent.com/99959289/156935320-4be474d5-0ce8-4af0-b6fb-2259821ccd41.jpg)
+
 
 Finally, the final boss, which can be deduced that it represents Fulgencio Batista, who was the elected president of Cuba from 1940 to 1944 and the military dictator from 1952 to 1959 before being overthrown by the Cuban Revolution, flees out of the island like the dictator did after the Cuban Revolution.
 
