@@ -21,7 +21,7 @@ The objective of the game is to defeat the tyranny of the king of the island (ba
 
 Github: [AdrianGPJ](https://github.com/AdrianGPJ)
 
-**Art:** Julia Serra
+**Art:** Júlia Serra
 
 Github: [softdrawss](https://github.com/softdrawss)
 
@@ -29,7 +29,7 @@ Github: [softdrawss](https://github.com/softdrawss)
 
 Github: [ivetetetete](https://github.com/ivetetetete)
 
-**Code:** Hector Garcia
+**Code:** Hèctor Garcia
 
 Github: [Neidragon](https://github.com/Neidragon)
 
