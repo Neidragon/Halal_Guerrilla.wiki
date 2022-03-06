@@ -27,7 +27,32 @@ Finally, the final boss, which can be deduced that it represents Fulgencio Batis
 
 ![escape](https://user-images.githubusercontent.com/99959289/156936806-bcee853b-fc94-4a98-8509-0cbf9077d676.jpg)
 
-# Sprites
+# Spritesç
+## Game
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Intro%20Spritesheet.png) to see the elements seen in the intro.
+
+## UI
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/UI%20_Sprites.png) to see the UI sprites.
+
+## Players
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/112fbf75d403c9288dee318f13936280b8f9a422/Spridesheets/Guerrilla%20War%20Player%201%20Spritesheet%20OK.png) to see the sprites of Player 1 (Che Guevara).
+
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Tank%20Spritesheet%20OK.png) to see the sprites of the tank.
+
+## Hostages
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Prisoner%20Spritesheet.png) to see the sprites the hostages.
+
+## Enemies
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Bullets%20Spritesheet.png) to see the sprites of the bullets.
+
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Weapon%20Spritesheet.png) to see the sprites of the weapons.
+
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Explosions%20Spritesheet.png) to see the sprites of the explosions.
+
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Truck%20Spritesheet.png) to see the sprites of the trucks.
+
+## Boss
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Boss%20Spritesheet.png) to see the sprites of the boss of level 1.
 
 # Level Art
 ## Level 1
