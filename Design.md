@@ -1,12 +1,39 @@
+## **Page Content**
+1. [Narrative Structure](#id1)
+2. [Analysis of level one](#id2)
+
+   2.1. [Characters](#id3)
+
+   2.2. [Weapons](#id4)
+
+   2.3. [Destruyable objects](#id5)
+
+   2.4. [Vehicles](#id6)
+
+3. [Gameplay](#id7)
+
+   3.1. [Difficulty](#id8)
+
+   3.2. [Movement and controls](#id9)
+
+   3.3. [Live, coins, and points](#id10)
+
+
+<div id='id1' />
+
 # Narrative Structure
 
 The story of Guerrilla War takes us into Cuba around the year 1960. In this game we will reincarnate a new version of Ernesto Guevara better known as Che Guevara if we play as player one or if we play as player two, we will be Fidel Castro. These two heroes will fight against the cruel domination of the king and his army trying to attack landing on the shore secretly, but the king’s military is waiting to attack them. After escaping the ambush of the shore, they will go to destroy the fortress and the coal mine to later attack the capitol and finally capture the palace and kill the king.  
 
 In this run and gun single-player/cooperative game we will have to make our way against a well-prepared army of soldiers with heavy machineries such as tanks, army trains, and helicopters in order to defeat the king. The only hope left for the people living on the island resides in our two heroes.
 
+<div id='id2' />
+
 # Analysis of level one
 
 In this analysis of the first level, we will see everything that appears in this level including the bosses, the weapons, the enemies, the main players, and the vehicles. We will structure in a table the images, the ammo, the range, the hit points, the name, the score, and a little description, even though this will variate depending on the category. 
+
+<div id='id3' />
 
 ## Characters
 ### Playable characters
@@ -24,6 +51,8 @@ In this analysis of the first level, we will see everything that appears in this
 | ![Screenshot_9](https://user-images.githubusercontent.com/99961049/156929087-8b2508dd-816f-4bce-ac3f-8abf60a7f5f8.png) | Red soldier  |300  |1  |This enemy only appears in some specific moments. The difference from the regular soldier is that he only appears in one form (straight and shooting with the machine gun three shots in bursts, some of them move and some of them don't). He also has no death animation and when he dies he always drops a heavy machine gun. |
 | ![Screenshot_13](https://user-images.githubusercontent.com/99961049/156929316-4d3468e4-e52e-40eb-b13c-3ea40f24418d.png)| War prisoner  |1000 if you rescue him and -500 if he dies in the crossfire  |1  |This NPC always appears tied into a pole and asking for help. If you take very long to rescue him there will always appear some enemies that will try to kill him. To rescue him you have to approach and they will untie and disappear. If you rescue one of these NPC while having a weapon equipped you will restore all the ammo. |
 | ![Screenshot_23](https://user-images.githubusercontent.com/99961049/156929326-f18752d7-b113-4c84-8d5f-5d9f46b0723c.png)| General  |-  | 30 soldiers  |This general appears in a pre-phase before the final boss. In this phase, he will be surrounded by 4 soldiers all the time (even if you kill them some more will appear) and you cannot damage him, the way to defeat him is to kill around 30 of the regular soldiers that appear around him and then he will go back and enter inside the helicopter (the final boss).  |
+
+<div id='id4' />
 
 ## Weapons
 ### Usable by the player
@@ -44,13 +73,18 @@ We have removed the ammo slot because the NPCs have unlimited ammo so it doesn't
 |![Screenshot_16](https://user-images.githubusercontent.com/99961049/156929436-80483b5e-5173-4747-9992-ac094ccdf751.png)| Mine  |Melee | At some points of the level there are some mines on the floor, if you step over one it explodes and kills you. You can't deactivate them. |
 |![Screenshot_19](https://user-images.githubusercontent.com/99961049/156929449-609c3557-2906-48f3-866f-2a2a7ce9636e.png)| Mortar  |3 tiles | Some enemies spawn with this weapon in some specific spots, this weapon does exactly the same as a grenade but it has a higher fire rate.  |
 
+<div id='id5' />
+
 ## Destroyable objects
+
 | Image | Name | Description |
 | ------------- | ------------- |------------- |
 |![Screenshot_14](https://user-images.githubusercontent.com/99961049/156929472-7ccfd958-804e-492c-85c3-5f4281eaaaa6.png)| Trench sack  | These trench sacks are displayed all over the game, can be destroyed with explosive weapons such as the grenade, the heavy machine gun, or the flamethrower. They can be used as a cover for normal bullets (the enemies will use them too. There is a specific point where a soldier appears and puts them back in a row).|
 |![Screenshot_18](https://user-images.githubusercontent.com/99961049/156929485-3eaf5745-0d33-4f95-9e4c-72b58961f21f.png)| Czech tank trap  | These tank traps are also over the whole level and they can be destroyed with explosive ammo. When not destroyed you can use them as a cover of the machinegun. |
 |![Screenshot_15](https://user-images.githubusercontent.com/99961049/156929480-5753ac11-effc-4605-86c1-899e17cebee2.png) | Fence  | This fence is in a specific part of the level and you have to destroy it in order to keep moving, they can be destroyed with explosive ammo, you can't shoot through them with normal bullets.|
 |![Screenshot_20](https://user-images.githubusercontent.com/99961049/156929509-d2a5d3d8-f9af-45e8-b40b-2a9dfd28ecd2.png)| Bridge  | At a certain point there is a bridge that can be destroyed with explosive ammo. If it is destroyed you will be forced to walk in the water that slows you. |
+
+<div id='id6' />
 
 ## Vehicles
 
@@ -61,12 +95,20 @@ We have removed the ammo slot because the NPCs have unlimited ammo so it doesn't
 |Tank that can be controlled by the player or the enemy:![Screenshot_21](https://user-images.githubusercontent.com/99961049/156929553-3ce5f70f-ac7b-490b-b57b-7cf72127d35a.png)| Tank  |600|One explosive bullet  | The tank can be used by the player and by the NPCs. Some NPCs will spawn inside a tank that can take one upgraded bullet hit but the soldier inside will survive, after the tank is destroyed it will remain four seconds, there, and then it will explode doing damage around him( one tile). There is another type of tank that can be used by the player but if you don't take it fast an enemy will, although he won't be able to move, it will only shoot. If you kill the enemy inside you will be able to take the tank again. When inside the tank you have an amount of fuel that will be running down through time, if you get a new weapon or rescue a prisoner the fuel will become full again and you will be able to use the tank more time if the fuel runs out you will no longer be able to move the tank although you will be able to still shoot. Also inside the tank, you can take the upgraded machine gun as well as the flamethrower, the tank will gain the upgrades that these weapons give. If you don't have any weapon equipped you will use the grenades as ammo (but they will be shot as straight missiles, not like grenades) if you run out of grenades you won't be able to shoot with the tank. |
 |![Screenshot_27](https://user-images.githubusercontent.com/99961049/156929845-dc6d992b-1114-46ed-af67-d6ac2dab74a5.png)| Boat  |-|Unhittable  |The boat appears in the river zone and has one special soldier that only appears in this vehicle that is wearing a rocket launcher and shoots at you with it. This boat appears randomly and can appear only at the right, only at the left, or at both sides. Also in the beginning cinematic, you enter the zone with a boat.|
 
+<div id='id7' />
+
 # Gameplay
+
 The goal of the game is to manage to go through the whole level without running out of coins. To do that you will have to keep moving forward following the path of the level. In order to beat it, it's not necessary to kill any enemy, in fact, you can get to the final boss only by destroying the fence (because is the only thing that blocks your way). So to finish the level the only enemy that you must defeat is the final boss. Obviously doing so we would die many times so to get to the end the usual way of playing is to kill all the enemies that stand in our way. As we explained before there are different types of enemies that we can defeat and different types of weapons to use, as well as prisoners to save.
+
+<div id='id8' />
 
 ## Difficulty
 In this first level, we would say that the difficulty isn't very high probably a 4/10 if it's not the first videogame that you play. In general, if you don't go running without thinking the level can be done without dying more than two or three times, except for two points that have a pick in difficulty. The first point is after destroying the military bus that you enter a zone where there are a lot of tanks. If you enter this zone with an upgraded weapon equipped is not that hard but if you don't have an upgraded weapon the difficulty grows a lot because destroying the tanks with grenades is much harder. The second hard part is the boss. Even the helicopter has a very simple pattern it is very hard to not get hit by the missiles because he is shooting them constantly and they cover a great part of the area, same as before if you enter with an upgraded weapon and shoot very fast you can defeat it very quickly. 
 In conclusion, the difficulty of the level isn't very high, in our experience, the thing that made it harder to play was the controls (which we will talk about later) because the game was thought to be played on an arcade, and playing it on the computer is much harder.
+
+<div id='id9' />
+
 ## Movement and controls
 ### Player
 Everyone in the game can move and shoot in eight directions like the eight directions of a compass. In pc, the way to move the player is the for arrows and with that, the player will move freely around the level but he will be only looking in front. In order to make him look at other directions to aim and shoot you have to press the Z key or the X key, one rotates to the right and the other to the left (obviously you can rebind the keys). To shoot bullets you have to press control and to throw grenades or to enter in tanks you have to press alt. These controls are very difficult to use on a keyboard it is because the game was thought to be played on an arcade. This arcade had two joysticks one for each player and four buttons on every side. The joystick is to move the player and the buttons same as the keyboard to move the aiming, the other two buttons are to shoot and to interact/throw grenades. To start the game on pc is with the 1 key and to put coins with the 5 key, we suppose that in the arcade With the tank happens exactly the same as with the player but if you press the alt key you just will leave the tank. In The arcade, we suppose that to start you will have to use the interact button.
@@ -76,7 +118,7 @@ Everyone in the game can move and shoot in eight directions like the eight direc
 
 ### Enemies movement
 
-We have already talked about the enemies movement at the table before but here we want to get deeper in this matter. There are many different patterns that the enemies have.
+We have already talked about the enemies movement at the table before but here we want to get deeper into this matter. There are many different patterns that the enemies have.
 - The first ones are enemies that come from the top, walk to a certain position, and stay there for a few seconds, if the player is in range they will shoot if not they will just stay there and when time passes they will go back from where they came from.
 - There are some enemies that will do the same but instead of shooting, they will throw grenades.
 - Some others will be standing in a place (usually behind a trench sack) and they will throw grenades but if you get too close or destroy the trench sack the enemies will do a little step back and continue shooting.
@@ -90,8 +132,9 @@ We have already talked about the enemies movement at the table before but here w
 - Same as with the bushes some enemies will appear from the water.
 - The last pattern is an enemy that does the same as the first one but lays on the floor for a moment shots three bullets and the leaves.
 
-## Lives, coins, and points
+<div id='id10' />
 
+## Lives, coins, and points
 Since the game was made for an arcade the points are collected all over the game and if you arrived at the end there was a table with the high scores scored in that machine. For every coin put in the machine you have three lives and when you run out of them you can use another coin in the next 10 seconds and respawn. When you use one life you will respawn in the down edge of the camera, the player will walk in a straight line to the low center and it will be immune while doing so (around 3 seconds). You when only lose all of our points if you die three times, meaning a whole coin. To win points you can defeat enemies, destroy tanks and save prisoners.
 
 Go [Up](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design) or return [Home](https://github.com/Neidragon/Halal_Guerrilla/wiki).
