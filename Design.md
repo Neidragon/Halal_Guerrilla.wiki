@@ -113,7 +113,21 @@ We have already talked about the enemies movement at the table before but here w
 ## Lives, coins, and points
 Since the game was made for an arcade the points are collected all over the game and if you arrived at the end there was a table with the high scores scored in that machine. For every coin put in the machine you have three lives and when you run out of them you can use another coin in the next 10 seconds and respawn. When you use one life you will respawn in the down edge of the camera, the player will walk in a straight line to the low center and it will be immune while doing so (around 3 seconds). You when only lose all of our points if you die three times, meaning a whole coin. To win points you can defeat enemies, destroy tanks and save prisoners.
 
+# External Links
+
+https://snk.fandom.com/wiki/Guerrilla_War
+
+https://www.youtube.com/watch?v=jCYKNKPXv1w&t=81s
+
+https://www.youtube.com/watch?v=jeiStali9Xg&t=121s
+
+https://www.youtube.com/watch?v=F24gCz4HbsM&t=72s
+
+Also to get all the screenshots and to actually play the game we used an emulator called [MAME](https://www.mamedev.org/).
+
+
 ***
 
 Go [Up](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design) or return [Home](https://github.com/Neidragon/Halal_Guerrilla/wiki).
+
 
