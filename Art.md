@@ -1,22 +1,32 @@
-## Analysis
+# Analysis
 The art of the game resembles a simple 2D scenario in terms of the scenography to represent the different areas, while having an extensive amount of details in the sprites, the backgrounds and animations. The art shows many similarities between real life and the scene portrayed in the game, as well as the historical events that the narrative explains, and tries to resemble reality without many details.
 The palette of the game consists in brown, green and blue shades that can be seen in the backgrounds of the island and the sprites. Occasionally, we can see other colors too, like red in hostages, some soldiers, the final boss and the explosions, or the color yellow in the second player.
 
-## Concept Art
+# Concept Art
 
-## Similarities between the game and real life
+
+
+
+# Similarities between the game and real life
 While in the United States the game was released as “Guerrilla war” and portrayed two unnamed rebel comandos as they raided an unnamed Caribbean island to free it from the rule of an unnamed dictator, in Japan the names were not erased and it portrayed Che Guevara and Fidel Castro and the defeat of the Batista regime in Cuba. There the game was released as “Guevara”, showing images of the revolutionary in some of their advertisements.
 
 There are many similarities between the game and the historical events that can be seen in the art of the game. For example, the sprites of the players are almost alike to both revolutionaries.
 
+The map that appears in the game, which shows the players how far are they ”from liberation”, or how far the players are from the final boss, resembles Cuba and what the island looks like.
+![image](https://user-images.githubusercontent.com/99959289/156934831-c549dd40-f485-4e69-8444-ca5bc146051e.jpg)
+![image (1)](https://user-images.githubusercontent.com/99959289/156935032-bb870173-f835-40a1-9c70-59b31758b72d.jpg)
 Finally, the final boss, which can be deduced that it represents Fulgencio Batista, who was the elected president of Cuba from 1940 to 1944 and the military dictator from 1952 to 1959 before being overthrown by the Cuban Revolution, flees out of the island like the dictator did after the Cuban Revolution.
 
-## Sprites
+# Sprites
 
-## Level Art
-### Level 1
+# Level Art
+## Level 1
 The first level shows three different areas: the forest, the farm and the bridge. It starts with what it seems to be a photograph and the words “Hail the heroes of the Revolution!”. After that, the players arrive at the island by boat, and the game explains the story of the island and what is happening. After that, the player or players start their journey.
+
 The player(s)’ journey starts in the forest, where we can see palm trees and bushes and the player has to fight the soldiers that appear during their way, through the bushes or from the trenches. There the player(s) will see the first objects that the player can interact with that will appear in the game (tanks and hostages, and later the player can acquire some of the enemies’ weapons).
+
 After that, the player(s) will encounter the farm, a large patch with some palm trees and plants apart from many soldiers that will attack the player from the trenches. Next to the farm the player will find some buildings, and will have to go through their way until the bridge.
+
 In the bridge, the player will encounter many soldiers and hostages and will have to cross by foot. After crossing part of the bridge, it would fall, so if the player(s) fall too they would have to go through the water and then go to the bridge while dodging and attacking the soldiers.
+
 Finally, the player will encounter the last soldiers of the level that will attack with bullets, bombs and even an helicopter. To continue to the next level, they would have to go through the two buildings in the center area until the screen fades in black.
