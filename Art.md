@@ -31,22 +31,22 @@ Finally, the final boss, which can be deduced that it represents Fulgencio Batis
 
 # Level Art
 ## Level 1
-Click here to see the map of the first level.
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla_War_ARC_Map_Level1.png) to see the map of the first level.
 
 The first level shows three different areas: the forest, the farm and the bridge. It starts with what it seems to be a photograph and the words “Hail the heroes of the Revolution!”. After that, the players arrive at the island by boat, and the game explains the story of the island and what is happening. After that, the player or players start their journey.
 
 ![first](https://user-images.githubusercontent.com/99959289/156937510-465c2eb7-fa93-42a4-9e97-39e81e5014fe.jpg)
 
-The player(s)’ journey starts in the forest, where we can see palm trees and bushes and the player has to fight the soldiers that appear during their way, through the bushes or from the trenches. There the player(s) will see the first objects that the player can interact with that will appear in the game (tanks and hostages, and later the player can acquire some of the enemies’ weapons).
+The player(s)' journey starts in the forest, where we can see palm trees and bushes and the player has to fight the soldiers that appear during their way, through the bushes or from the trenches. There the player(s) will see the first objects that the player can interact with that will appear in the game (tanks and hostages, and later the player can acquire some of the enemies’ weapons).
 
-
+![forest](https://user-images.githubusercontent.com/99959289/156939402-90831e4c-ab88-48c3-aedf-952f187ceb14.jpg)
 
 After that, the player(s) will encounter the farm, a large patch with some palm trees and plants apart from many soldiers that will attack the player from the trenches. Next to the farm the player will find some buildings, and will have to go through their way until the bridge.
 
-
+![farm](https://user-images.githubusercontent.com/99959289/156940863-e10e25fc-4f0a-4a8f-835e-fb03025d2a19.jpg)
 
 In the bridge, the player will encounter many soldiers and hostages and will have to cross by foot. After crossing part of the bridge, it would fall, so if the player(s) fall too they would have to go through the water and then go to the bridge while dodging and attacking the soldiers.
 
-
+![river](https://user-images.githubusercontent.com/99959289/156940959-bea38687-fbed-453b-bf74-c9657a60ac90.jpg)
 
 Finally, the player will encounter the last soldiers of the level that will attack with bullets, bombs and even an helicopter. To continue to the next level, they would have to go through the two buildings in the center area until the screen fades in black.
