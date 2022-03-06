@@ -14,7 +14,7 @@
 - - [Difficulty](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Difficulty)
 - - [Player movement](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Player-movement)
 - - [Enemies movement](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Enemies-movement)
-- - [Lives, coins, and points](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Lives,-coins,-and-points)
+- - [Lives, coins, and points](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Lives-coins-and-points)
 
 # Narrative Structure
 
