@@ -1,7 +1,7 @@
 # **Halal Games project 1: Guerrilla War**
 
 ## Team Logo
-
+![halal games2](https://user-images.githubusercontent.com/99960719/156939536-55cd8bc2-a2b3-41dd-9683-01edfa855632.png)
 
 ## Team photo
 ![IMG20220304124917](https://user-images.githubusercontent.com/99961049/156935031-2c02602d-13b8-476a-b2fc-f64ac1fd8916.jpg)
