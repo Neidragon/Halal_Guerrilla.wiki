@@ -11,10 +11,10 @@ In this analysis of level one, we will see everything that appears in this level
 ## Characters
 ### Playable characters
 
-| Sprite | Name |points | hits |Descripition |
-| ------------- | ------------- |------------- | ------------- |------------- |
-| Contenido de la   | Che Guevara  |- | 1  |This is the main character of the game, as any character allied or enemy in this game it has only one hitpoint except for vehicles and bosses  |
-| Contenido de la   | Fidel Castro  |- | 1  |This is the second player of the game, it has exactly the same stats as the first one  |
+| Sprite | Name | hits |Descripition |
+| ------------- | ------------- |------------- | ------------- |
+| Contenido de la   | Che Guevara  | 1  |This is the main character of the game, as any character allied or enemy in this game it has only one hitpoint except for vehicles and bosses  |
+| Contenido de la   | Fidel Castro  | 1  |This is the second player of the game, it has exactly the same stats as the first one  |
 
 ### Non-playable characters
 
