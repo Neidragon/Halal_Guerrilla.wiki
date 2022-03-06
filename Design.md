@@ -1,11 +1,19 @@
 ## Page Content
-- [Narrative Structure](Narrative-Structure)
 
-- [Analysis of level one](Analysis-of-level-one)
-
-- - [Characters](Characters)
-
-[Narrative Structure](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Narrative-Structure)
+- [Narrative Structure](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Narrative-Structure)
+- [Analysis of level one](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Analysis-of-level-one)
+- - - [Characters](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/##Characters)
+- - - [Playable characters](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/###Playable-characters)
+- - [Non-playable characters](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/###Non-playable-characters)
+- - [Weapons](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/##Characters)
+- - - [Usable by the player](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/###Usable-by-the-player)
+- - - [Non-usable by the player](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/###Non-usable-by-the-player)
+- - [Destroyable objects](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/##Destroyable-objects)
+- [Gameplay](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Gameplay)
+- - [Difficulty](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/##Difficulty)
+- - [Player movement](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/###Player-movement)
+- - [Enemies movement](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/###Enemies-movement)
+- - [Lives, coins, and points](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/##Lives,-coins,-and-points)
 
 # Narrative Structure
 
@@ -80,7 +88,7 @@ In this first level, we would say that the difficulty isn't very high probably a
 In conclusion, the difficulty of the level isn't very high, in our experience, the thing that made it harder to play was the controls (which we will talk about later) because the game was thought to be played on an arcade, and playing it on the computer is much harder.
 
 ## Movement and controls
-### Player
+### Player movement
 Everyone in the game can move and shoot in eight directions like the eight directions of a compass. In pc, the way to move the player is the for arrows and with that, the player will move freely around the level but he will be only looking in front. In order to make him look at other directions to aim and shoot you have to press the Z key or the X key, one rotates to the right and the other to the left (obviously you can rebind the keys). To shoot bullets you have to press control and to throw grenades or to enter in tanks you have to press alt. These controls are very difficult to use on a keyboard it is because the game was thought to be played on an arcade. This arcade had two joysticks one for each player and four buttons on every side. The joystick is to move the player and the buttons same as the keyboard to move the aiming, the other two buttons are to shoot and to interact/throw grenades. To start the game on pc is with the 1 key and to put coins with the 5 key, we suppose that in the arcade With the tank happens exactly the same as with the player but if you press the alt key you just will leave the tank. In The arcade, we suppose that to start you will have to use the interact button.
 
 ![guerrilla-war-flyer](https://user-images.githubusercontent.com/99961049/156927997-761585e8-babc-41e9-abcb-1ce8b9d6bb64.jpg)
