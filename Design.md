@@ -5,6 +5,7 @@
 
 - - [Characters](Characters)
 
+[Narrative Structure](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Narrative-Structure)
 
 # Narrative Structure
 
