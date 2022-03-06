@@ -14,7 +14,7 @@ There are many similarities between the game and the historical events that can 
 
 The map that appears in the game, which shows the players how far are they ”from liberation”, or how far the players are from the final boss, resembles Cuba and what the island looks like.
 
-![image](https://user-images.githubusercontent.com/99959289/156934831-c549dd40-f485-4e69-8444-ca5bc146051e.jpg)
+![image](https://user-images.githubusercontent.com/99959289/156935468-39812716-d594-4865-8d3f-7f1ed08fbb76.jpg)
 ![image (2)](https://user-images.githubusercontent.com/99959289/156935320-4be474d5-0ce8-4af0-b6fb-2259821ccd41.jpg)
 
 
