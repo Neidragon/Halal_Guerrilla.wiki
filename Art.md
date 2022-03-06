@@ -10,6 +10,9 @@ The palette of the game consists in brown, green and blue shades that can be see
 # Similarities between the game and real life
 While in the United States the game was released as “Guerrilla war” and portrayed two unnamed rebel comandos as they raided an unnamed Caribbean island to free it from the rule of an unnamed dictator, in Japan the names were not erased and it portrayed Che Guevara and Fidel Castro and the defeat of the Batista regime in Cuba. There the game was released as “Guevara”, showing images of the revolutionary in some of their advertisements.
 
+![publi](https://user-images.githubusercontent.com/99959289/156935917-5cb38cf0-fe03-404e-9a8b-5cd3e40f670a.jpg)
+
+
 There are many similarities between the game and the historical events that can be seen in the art of the game. For example, the sprites of the players are almost alike to both revolutionaries.
 
 The map that appears in the game, which shows the players how far are they ”from liberation”, or how far the players are from the final boss, resembles Cuba and what the island looks like.
