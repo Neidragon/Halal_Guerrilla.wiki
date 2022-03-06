@@ -43,6 +43,10 @@ Finally, the final boss, which can be deduced that it represents Fulgencio Batis
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Prisoner%20Spritesheet.png) to see the sprites the hostages.
 
 ## Enemies
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/2ff2487076f35c995fa52dd35a5e5d06a7a0ae16/Spridesheets/Guerrilla%20War%20Enemy%20Spritesheet.png) to see the regular enemies.
+
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/2ff2487076f35c995fa52dd35a5e5d06a7a0ae16/Spridesheets/Guerrilla%20War%20Enemy%20Red%20Spritesheet.png) to see the enemies in red.
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Bullets%20Spritesheet.png) to see the sprites of the bullets.
 
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Weapon%20Spritesheet.png) to see the sprites of the weapons.
