@@ -10,18 +10,18 @@ The genre's origins come from the video game developed in 1962, Spacewar! Then g
 ## [Ikari Warriors](https://en.wikipedia.org/wiki/Ikari_Warriors)
 A top-down shooter where one or two bandana-wearing commandos fight enemy forces in a jungle. It is notable for allowing the player to pilot various vehicles including a tank and a helicopter.
 
-(here goes image)
+![2361849-nes_ikariwarriors](https://user-images.githubusercontent.com/99961049/156938097-94afa0e5-160f-47de-86c8-8bfdcd8ac2d7.jpg)
 
 -Cartridge cover Ikari Warriors-
  
 ## [Iron Tank: The Invasion of Normandy](https://en.wikipedia.org/wiki/Iron_Tank)
 A vertical-scrolling shoot 'em up from SNK in which the player controls a tank. It is reminiscent of games like Ikari Warriors (also by SNK) and Commando. Known as "Great Tank" in Japan.
 
-(here goes image)
+![iron-tank](https://user-images.githubusercontent.com/99961049/156938115-806f3112-a80e-476c-b308-157bcf0aaee0.jpg)
 
 -Iron Tank Gameplay (NES)-
 
-(here goes iamge)
+![unnamed](https://user-images.githubusercontent.com/99961049/156938118-81f52ed3-f633-44ae-826b-83f23c96d318.jpg)
 
 -Cartridge cover Iron Tank-
 
