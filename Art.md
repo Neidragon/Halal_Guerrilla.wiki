@@ -19,15 +19,15 @@ There are many similarities between the game and the historical events that can 
 
 The map that appears in the game, which shows the players how far are they ”from liberation”, or how far the players are from the final boss, resembles Cuba and what the island looks like.
 
-![image](https://user-images.githubusercontent.com/99959289/156935468-39812716-d594-4865-8d3f-7f1ed08fbb76.jpg)
+![image (1)](https://user-images.githubusercontent.com/99959289/156942974-ddfe2470-cbad-417d-ba18-46cace8bc8d9.jpg)
 
-![image (2)](https://user-images.githubusercontent.com/99959289/156935320-4be474d5-0ce8-4af0-b6fb-2259821ccd41.jpg)
+![maps](https://user-images.githubusercontent.com/99959289/156943036-6582be76-0c96-4b83-bee1-665fefba3ce9.jpg)
 
 Finally, the final boss, which can be deduced that it represents Fulgencio Batista, who was the elected president of Cuba from 1940 to 1944 and the military dictator from 1952 to 1959 before being overthrown by the Cuban Revolution, escapes from the revolutionaries out of the island like the dictator did after the Cuban Revolution.
 
 ![escape](https://user-images.githubusercontent.com/99959289/156936806-bcee853b-fc94-4a98-8509-0cbf9077d676.jpg)
 
-# Spritesç
+# Sprites
 ## Game
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Intro%20Spritesheet.png) to see the elements seen in the intro.
 
@@ -68,10 +68,21 @@ The player(s)' journey starts in the forest, where we can see palm trees and bus
 
 After that, the player(s) will encounter the farm, a large patch with some palm trees and plants apart from many soldiers that will attack the player from the trenches. Next to the farm the player will find some buildings, and will have to go through their way until the bridge.
 
-![farm](https://user-images.githubusercontent.com/99959289/156940863-e10e25fc-4f0a-4a8f-835e-fb03025d2a19.jpg)
+![farm (1)](https://user-images.githubusercontent.com/99959289/156943068-1b364ea7-f7e6-447d-935b-6c8d7e662ea8.jpg)
 
 In the bridge, the player will encounter many soldiers and hostages and will have to cross by foot. After crossing part of the bridge, it would fall, so if the player(s) fall too they would have to go through the water and then go to the bridge while dodging and attacking the soldiers.
 
-![river](https://user-images.githubusercontent.com/99959289/156940959-bea38687-fbed-453b-bf74-c9657a60ac90.jpg)
+![river (1)](https://user-images.githubusercontent.com/99959289/156943096-f04deea6-fc17-4587-b3da-47f2c60857ed.jpg)
 
 Finally, the player will encounter the last soldiers of the level that will attack with bullets, bombs and even an helicopter. To continue to the next level, they would have to go through the two buildings in the center area until the screen fades in black.
+
+# External Links
+[https://www.youtube.com/watch?v=aA2-vDnTYZA](https://www.youtube.com/watch?v=aA2-vDnTYZA)
+
+[http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=gwar](http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=gwar)
+
+[https://twitter.com/french_retrogam/status/1232701635048153090](https://twitter.com/french_retrogam/status/1232701635048153090)
+
+[https://snk.fandom.com/wiki/Guerrilla_War](https://snk.fandom.com/wiki/Guerrilla_War)
+
+[https://www.arcade-museum.com/game_detail.php?game_id=8023](https://www.arcade-museum.com/game_detail.php?game_id=8023)
