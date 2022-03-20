@@ -9,7 +9,7 @@
 ### Level 1 completed Music [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/main/Sounds/gwar-127.wav)
 ![Sin título-1](https://user-images.githubusercontent.com/99960719/156937272-db29df2a-058f-44b2-aba2-db9407184ded.png)
 
-### Boss Music [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/main/Sounds/gwar-104.wav)
+### Boss Music [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/main/Sounds/gwar-104.mp3)
 ![image](https://user-images.githubusercontent.com/99960719/156938657-5ec661e0-1684-4785-8218-50360f8f54d0.png)
 
 ### Game Over Music [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/main/Sounds/gwar-103.mp3)
