@@ -30,37 +30,45 @@ Finally, the final boss, which can be deduced that it represents Fulgencio Batis
 # Sprites
 ## Game
 ![Guerrilla War Intro Spritesheet](https://user-images.githubusercontent.com/99959289/159305821-66826ac1-64bb-489d-a77b-b42f6e208d4f.png)
+
 [Click here]
 (https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Intro%20Spritesheet.png) to see the elements seen in the intro.
 
 ## UI
 ![UI _Sprites](https://user-images.githubusercontent.com/99959289/159306091-04a76bee-0932-46c6-9bc2-9cb53fe47fc1.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/UI%20_Sprites.png) to see the UI sprites.
 
 ## Players
 ### Player 1
 ![Guerrilla War Player 1 Spritesheet OK](https://user-images.githubusercontent.com/99959289/159308817-bf6aec31-b1ce-4651-9602-68ec5dfaf428.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/112fbf75d403c9288dee318f13936280b8f9a422/Spridesheets/Guerrilla%20War%20Player%201%20Spritesheet%20OK.png) to see the sprites of Player 1 (Che Guevara).
 
 ### Weapons
 ![Guerrilla War Weapon Spritesheet](https://user-images.githubusercontent.com/99959289/159311812-28489deb-c8af-49a0-9a87-b0377406e211.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Weapon%20Spritesheet.png) to see the sprites of the weapons.
 
 ### Tanks
 ![Guerrilla War Tank Spritesheet OK](https://user-images.githubusercontent.com/99959289/159311371-7e133dbc-af4d-4b35-a3c7-5a988e8d8375.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Tank%20Spritesheet%20OK.png) to see the sprites of the tank.
 
 ### Bullets
 ![Guerrilla War Bullets Spritesheet](https://user-images.githubusercontent.com/99959289/159311772-3c971ca8-b590-4b95-bf43-c33ceacfb40a.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Bullets%20Spritesheet.png) to see the sprites of the bullets.
 
 ## Hostages
 ![Guerrilla War Prisoner Spritesheet](https://user-images.githubusercontent.com/99959289/159311259-3f5f0e4f-37aa-47fa-a251-15e38ecd10dc.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Prisoner%20Spritesheet.png) to see the sprites the hostages.
 
 ## Enemies
 ### Regular Enemies
 ![Guerrilla War Enemy Spritesheet](https://user-images.githubusercontent.com/99959289/159312660-f371c8d4-48f6-47df-b2bb-a83d03d7d684.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/2ff2487076f35c995fa52dd35a5e5d06a7a0ae16/Spridesheets/Guerrilla%20War%20Enemy%20Spritesheet.png) to see the regular enemies.
 
 ### Red Enemies
@@ -69,14 +77,17 @@ Finally, the final boss, which can be deduced that it represents Fulgencio Batis
 
 ### Explosions
 ![Guerrilla War Explosions Spritesheet](https://user-images.githubusercontent.com/99959289/159312527-21efdd0c-ca98-4622-b2b6-ed579c54c765.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Explosions%20Spritesheet.png) to see the sprites of the explosions.
 
 ### Trucks
 ![Guerrilla War Tank Spritesheet OK](https://user-images.githubusercontent.com/99959289/159312494-643963cd-c65f-4b3c-91fc-9df7263f4d50.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Truck%20Spritesheet.png) to see the sprites of the trucks.
 
 ## Boss
 ![Guerrilla War Boss Spritesheet](https://user-images.githubusercontent.com/99959289/159312462-9ab389bb-c75d-496e-a2d5-321fba3455af.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Boss%20Spritesheet.png) to see the sprites of the boss of level 1.
 
 ## Map
