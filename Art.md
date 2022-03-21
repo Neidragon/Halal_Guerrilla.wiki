@@ -60,7 +60,6 @@ Finally, the final boss, which can be deduced that it represents Fulgencio Batis
 
 # Level Art
 ## Level 1
-[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla_War_ARC_Map_Level1.png) to see the map of the first level.
 
 The first level shows three different areas: the forest, the farm and the bridge. It starts with what it seems to be a photograph and the words “Hail the heroes of the Revolution!”. After that, the players arrive at the island by boat, and the game explains the story of the island and what is happening. After that, the player or players start their journey.
 
