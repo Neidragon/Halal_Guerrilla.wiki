@@ -31,8 +31,7 @@ Finally, the final boss, which can be deduced that it represents Fulgencio Batis
 ## Game
 ![Guerrilla War Intro Spritesheet](https://user-images.githubusercontent.com/99959289/159305821-66826ac1-64bb-489d-a77b-b42f6e208d4f.png)
 
-[Click here]
-(https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Intro%20Spritesheet.png) to see the elements seen in the intro.
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/2ff2487076f35c995fa52dd35a5e5d06a7a0ae16/Spridesheets/Guerrilla%20War%20Intro%20Spritesheet.png) to see the elements seen in the intro.
 
 ## UI
 ![UI _Sprites](https://user-images.githubusercontent.com/99959289/159306091-04a76bee-0932-46c6-9bc2-9cb53fe47fc1.png)
