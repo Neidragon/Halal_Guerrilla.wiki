@@ -15,7 +15,7 @@
 - - [Player movement](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Player-movement)
 - - [Enemies movement](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Enemies-movement)
 - - [Lives, coins, and points](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Lives-coins-and-points)
-- - [Collision Layout](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Collision-Layout)
+- - [Collision Layout and level map](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Collision-Layout-and-level-map)
 
 # Narrative Structure
 
@@ -114,9 +114,16 @@ We have already talked about the enemies movement at the table before but here w
 ## Lives, coins, and points
 Since the game was made for an arcade the points are collected all over the game and if you arrived at the end there was a table with the high scores scored in that machine. For every coin put in the machine you have three lives and when you run out of them you can use another coin in the next 10 seconds and respawn. When you use one life you will respawn in the down edge of the camera, the player will walk in a straight line to the low center and it will be immune while doing so (around 3 seconds). You when only lose all of our points if you die three times, meaning a whole coin. To win points you can defeat enemies, destroy tanks and save prisoners.
 
-## Collision Layout
+## Collision Layout and level map
+
+Collision layout
 
 ![Screenshot_1](https://user-images.githubusercontent.com/99961049/159176359-1615e3ee-1512-4408-846b-f937f808dd97.png)
+
+
+Level 1 map
+
+[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla_War_ARC_Map_Level1.png) to see the map of the first level.
 
 # External Links
 
