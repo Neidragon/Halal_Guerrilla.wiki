@@ -72,6 +72,7 @@ Finally, the final boss, which can be deduced that it represents Fulgencio Batis
 
 ### Red Enemies
 ![Guerrilla War Enemy Red Spritesheet](https://user-images.githubusercontent.com/99959289/159312612-f2e49896-fc75-42f7-859c-55abf687f641.png)
+
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/2ff2487076f35c995fa52dd35a5e5d06a7a0ae16/Spridesheets/Guerrilla%20War%20Enemy%20Red%20Spritesheet.png) to see the enemies in red.
 
 ### Explosions
