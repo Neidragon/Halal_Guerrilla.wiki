@@ -81,7 +81,7 @@ Finally, the final boss, which can be deduced that it represents Fulgencio Batis
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Explosions%20Spritesheet.png) to see the sprites of the explosions.
 
 ### Trucks
-![Guerrilla War Tank Spritesheet OK](https://user-images.githubusercontent.com/99959289/159312494-643963cd-c65f-4b3c-91fc-9df7263f4d50.png)
+![Guerrilla War Truck Spritesheet](https://user-images.githubusercontent.com/99959289/159368094-6e3eb44a-24c3-4e33-9388-d5be30fa5210.png)
 
 [Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla%20War%20Truck%20Spritesheet.png) to see the sprites of the trucks.
 
