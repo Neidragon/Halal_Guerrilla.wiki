@@ -48,7 +48,7 @@ This is the final screen of the video game.
 ![Twelfth](https://user-images.githubusercontent.com/99959049/156941086-d2549530-20b0-42ad-8761-84ac19b9f418.jpg)
 
 ## Highscore screen
-At the end of the video game, the ranking of scores is shown.
+If you press a determined key when the video game starts or when the texts appear, it will be shown the score ranking:
 
 ![image](https://user-images.githubusercontent.com/99959049/159473168-ce0cfa3e-3d01-42fd-97b7-dcbf76640df3.png)
 
