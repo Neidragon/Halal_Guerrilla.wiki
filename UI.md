@@ -47,6 +47,11 @@ This is the final screen of the video game.
 
 ![Twelfth](https://user-images.githubusercontent.com/99959049/156941086-d2549530-20b0-42ad-8761-84ac19b9f418.jpg)
 
+## Highscore screen
+At the end of the video game, the ranking of scores is shown.
+![image](https://user-images.githubusercontent.com/99959049/159473168-ce0cfa3e-3d01-42fd-97b7-dcbf76640df3.png)
+
+
 ## Level completed
 Every time a level is completed, a map of the island appears, with a section lightened. That represents the sections, it has already been completed.
 
