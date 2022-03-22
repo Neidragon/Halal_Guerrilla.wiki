@@ -49,6 +49,7 @@ This is the final screen of the video game.
 
 ## Highscore screen
 At the end of the video game, the ranking of scores is shown.
+
 ![image](https://user-images.githubusercontent.com/99959049/159473168-ce0cfa3e-3d01-42fd-97b7-dcbf76640df3.png)
 
 
@@ -68,11 +69,8 @@ Every time a level is completed, a map of the island appears, with a section lig
 
 This is the screen flow of the video game: 
 
-![Navigation Map](https://user-images.githubusercontent.com/99959049/159525485-b8be899e-c544-4508-99b1-40561177ff10.jpg)
 
-
-
-
+![Navigation Map](https://user-images.githubusercontent.com/99959049/159525646-7cb94640-3c3b-4b05-aa22-7dc8282a9f41.png)
 
 
 
