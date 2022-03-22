@@ -69,9 +69,7 @@ Every time a level is completed, a map of the island appears, with a section lig
 
 This is the screen flow of the video game: 
 
-
-![Navigation Map](https://user-images.githubusercontent.com/99959049/159525646-7cb94640-3c3b-4b05-aa22-7dc8282a9f41.png)
-
+![nm](https://user-images.githubusercontent.com/99959049/159535180-f49ca64f-1823-4328-9dff-0f485c75ec94.png)
 
 
 
