@@ -1,4 +1,4 @@
-# ## ### # **Halal Games project 1: Guerrilla War**
+# **Halal Games project 1: Guerrilla War**
 
 ## Team Logo
 ![halal games3](https://user-images.githubusercontent.com/99960719/156939600-8f5c3d33-6aaa-4b48-8e21-43449b0d05f7.png)
@@ -25,10 +25,6 @@ Github: [AdrianGPJ](https://github.com/AdrianGPJ)
 
 Github: [softdrawss](https://github.com/softdrawss)
 
-**Q&A:** Ivette Sanjurjo
-
-Github: [ivetetetete](https://github.com/ivetetetete)
-
 **Code:** Hèctor Garcia
 
 Github: [Neidragon](https://github.com/Neidragon)
@@ -39,12 +35,13 @@ Github: [Paules23](https://github.com/Paules23)
 
 ## Index
 
-- [Art](https://github.com/Neidragon/Halal_Guerrilla/wiki/Art)
-- [Audio](https://github.com/Neidragon/Halal_Guerrilla/wiki/Audio)
-- [Design](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design)
-- [General analysis](https://github.com/Neidragon/Halal_Guerrilla/wiki/General-analysis)
-- [UI](https://github.com/Neidragon/Halal_Guerrilla/wiki/UI)
-- [External links](https://github.com/Neidragon/Halal_Guerrilla/wiki/External-links)
+- [Art](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Art)
+- [Audio](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Audio)
+- [Design](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design)
+- [General analysis](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/General-analysis)
+- [UI](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/UI)
+- [External links](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/External-links)
+
 
 
 
